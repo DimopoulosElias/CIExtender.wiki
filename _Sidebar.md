@@ -1,0 +1,12 @@
+- Technical Details about the project
+  - [[SQLMap, Databases, Techniques and Code Injections]]
+  - [[Messing around with payload XMLs]]
+  - [[PHP Databases]]
+- Adding support for... PHP Databases
+  - [[Intro]]
+  - [[queries.xml]]
+  - [[Payloads]]
+  - [[PHP Plugins]]
+  - [[SQLMap's generic plugins]]
+  - [[Core files]]
+- [[The End]]
