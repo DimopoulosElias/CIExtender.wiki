@@ -25,17 +25,17 @@ I believe that it is better to present the changes with a diffs:
 
 `lib/controller/handler.py`:
 
-![handler.py](uploads/5b435cf35b9cc973d2ae938ec0a3feb3/handler.py.png)
+![handler.py](https://github.com/DimopoulosElias/CIExtender/blob/Dev/WikiImages/handler.py.png)
 
  *What is the "MySQLConn" in the PHP DB? Nothing. There is no meaning for a Database Connection in a PHP Code Injection. I just left it there in order to avoid misfunctions. Maybe in the feature I will check if I can remove it without issues.*
 
 `lib/core/settings.py` :
 
-![settings.py](uploads/1bc4ae5b7347ef30ab0b2a42b6bb69c7/settings.py.png)
+![settings.py](https://github.com/DimopoulosElias/CIExtender/blob/Dev/WikiImages/settings.py.png)
 
 `lib/core/dicts.py` and `lib/core/enums.py` :
 
-![dicts_enums](uploads/44ca0912608a3a776d8ed8b001b3d266/dicts_enums.png)
+![dicts_enums](https://github.com/DimopoulosElias/CIExtender/blob/Dev/WikiImages/dicts_enums.png)
 
 The `lib/controller/checks.py` and `lib/techniques/blind/inference.py` have mostly additions regarding the "INFERENCE CHARS". 
 
@@ -43,16 +43,16 @@ Please note, that in the following picture, I have also used the PYTHON and SHEL
 
 `lib/controller/checks.py`:
 
-![checks.py1](uploads/2f64ec5fda0f5651f132453ae79e7f20/checks.py1.png)
-![checks.py2](uploads/a87d89a5944fe2e971e3d595ddcf34ea/checks.py2.png)
+![check.py1](https://github.com/DimopoulosElias/CIExtender/blob/Dev/WikiImages/checks.py1.png)
+![checks.py2](https://github.com/DimopoulosElias/CIExtender/blob/Dev/WikiImages/checks.py2.png)
 
 And finally the `lib/techniques/blind/inference.py` . I am still working on this file, so changes may be required:
 
-![inference.py](uploads/a28e49fc9dbbc8148bd60d5ebdc66d80/inference.py.PNG)
+![inference.py](https://github.com/DimopoulosElias/CIExtender/blob/Dev/WikiImages/inference.py.png)
 
 Finally the `lib/core/agent.py`:
 
-![is_null](uploads/709728fde9146dd2da2a3fb853d3f151/is_null.PNG)
+![is_null](https://github.com/DimopoulosElias/CIExtender/blob/Dev/WikiImages/is_null.png)
 
 Do you remember the note you (didn't) took when you were (not) reading the "queries.xml" section? The is_null in PHP needs two arguments and SQLMap uses the "old school" format, so only one is allowed. 
 
